@@ -1,0 +1,10 @@
+{
+  "name": "menuApi",
+  "version": "1.0.0",
+  "description": "今天吃啥子 - 家庭菜单云函数",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "@cloudbase/node-sdk": "4.2.2"
+  }
+}
